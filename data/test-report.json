@@ -2,19 +2,19 @@
   "mode": "incremental",
   "source": "https://www.edmliveset.com/radio/",
   "cutoff": "2025-01-01",
-  "run_at": "2026-12-02T06:14:19.053149+00:00",
-  "script_started_at_utc": "2026-12-02T06:12:14.806973+00:00",
-  "script_elapsed_seconds": 124.3,
-  "audio_refresh_seconds": 114.25,
-  "audio_urls_refreshed": 0,
-  "discovered": 1,
-  "newly_checked": 1,
+  "run_at": "2026-12-03T10:48:59.357864+00:00",
+  "script_started_at_utc": "2026-12-03T10:44:02.182789+00:00",
+  "script_elapsed_seconds": 297.27,
+  "audio_refresh_seconds": 271.94,
+  "audio_urls_refreshed": 883,
+  "discovered": 3,
+  "newly_checked": 3,
   "archived_total": 4933,
   "published": 4933,
   "audio_confirmed": 4933,
   "old_links_audited": 20,
-  "old_links_still_valid": 18,
-  "old_links_degraded": 2,
+  "old_links_still_valid": 20,
+  "old_links_degraded": 0,
   "moved_to_review": 0,
   "tracklists_found": 4932,
   "cover_cache": {
@@ -25,62 +25,76 @@
       {
         "series": "Sorry For The Noise with Amber Broos – July, 2026",
         "source_url": "https://cdn.edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp",
-        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp [https://www.edmliveset.com/radio/sorry-for-the-noise-with-amber-broos-july-2026/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='www.edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp (Caused by NewConnectionError(\"HTTPSConnection(host='www.edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp (Caused by NewConnectionError(\"HTTPSConnection(host='edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://cdn.edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
+        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp [https://www.edmliveset.com/radio/sorry-for-the-noise-with-amber-broos-july-2026/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://cdn.edmliveset.com/wp-content/uploads/2026/03/Sorry-For-The-Noise-with-Amber-Broos.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
       },
       {
         "series": "Hardcore Will Never Di‪e",
         "source_url": "https://cdn.edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp",
-        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp [https://www.edmliveset.com/radio/dj-ezc-hardcore-will-never-die-564/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='www.edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2023/05/Hardcore-Will-Never-Di%E2%80%AAe.webp (Caused by NewConnectionError(\"HTTPSConnection(host='www.edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2023/05/Hardcore-Will-Never-Di%E2%80%AAe.webp (Caused by NewConnectionError(\"HTTPSConnection(host='edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://cdn.edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
+        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp [https://www.edmliveset.com/radio/dj-ezc-hardcore-will-never-die-564/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://cdn.edmliveset.com/wp-content/uploads/2023/05/Hardcore-Will-Never-Di‪e.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
       },
       {
         "series": "Colorcast , Kaiyan",
         "source_url": "https://cdn.edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp",
-        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp [https://www.edmliveset.com/radio/colorcast-radio-show-radio-274-with-ophanim-b2b-kaiyan-road-to-day-of-light/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='www.edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2023/05/Colorcast-Radio-Show.webp (Caused by NewConnectionError(\"HTTPSConnection(host='www.edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2023/05/Colorcast-Radio-Show.webp (Caused by NewConnectionError(\"HTTPSConnection(host='edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://cdn.edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
+        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp [https://www.edmliveset.com/radio/colorcast-radio-show-radio-274-with-ophanim-b2b-kaiyan-road-to-day-of-light/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://cdn.edmliveset.com/wp-content/uploads/2023/05/Colorcast-Radio-Show.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
       },
       {
         "series": "Anna Tur , Drumcode Live",
         "source_url": "https://cdn.edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp",
-        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp [https://www.edmliveset.com/radio/drumcode-radio-813-anna-tur-live-from-ku-barcelona/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='www.edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2024/01/Drumcode-Radio.webp (Caused by NewConnectionError(\"HTTPSConnection(host='www.edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2024/01/Drumcode-Radio.webp (Caused by NewConnectionError(\"HTTPSConnection(host='edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://cdn.edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
+        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp [https://www.edmliveset.com/radio/drumcode-radio-813-anna-tur-live-from-ku-barcelona/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://cdn.edmliveset.com/wp-content/uploads/2024/01/Drumcode-Radio.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
       },
       {
         "series": "V Podcast",
         "source_url": "https://cdn.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp",
-        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/radio/v-podcast-174-bryan-gee/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='www.edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/01/V-Podcast.webp (Caused by NewConnectionError(\"HTTPSConnection(host='www.edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: HTTPSConnectionPool(host='edmliveset.com', port=443): Max retries exceeded with url: /wp-content/uploads/2026/01/V-Podcast.webp (Caused by NewConnectionError(\"HTTPSConnection(host='edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\")); https://cdn.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
+        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/radio/v-podcast-174-bryan-gee/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://cdn.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
       }
     ]
   },
-  "discovery_errors": [
-    {
-      "page": 1,
-      "url": "https://www.edmliveset.com/radio/",
-      "error": "HTTPSConnectionPool(host='www.edmliveset.com', port=443): Max retries exceeded with url: /radio/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-    }
-  ],
-  "pages_scanned": 0,
+  "discovery_errors": [],
+  "pages_scanned": 3,
   "cutoff_reached": false,
   "oldest_added_checked": "",
   "page_limit_reached": false,
   "episodes": [
     {
+      "index": 5046,
+      "title": "Fedde Le Grand – Darklight Sessions 745",
+      "page_url": "https://www.edmliveset.com/radio/fedde-le-grand-darklight-sessions-745/",
+      "audio_url": "https://content.libsyn.com/p/f/5/b/f5b78646a7288d4f/Fedde_Le_Grand_-_Darklight_Sessions_745_-_Global.mp3?c_id=209432554&cs_id=209432554&response-content-type=audio%2Fmpeg&Expires=1796299684&Signature=dtdn2A0HarjnXG7InFuhi9MG44~Dkn-cFyK0OeSokCl4BKFpzR2CoFaGaKi~1nDxel3UUOe-STnWnNxMLRbHXkUshRA-2zzKFnkAqzznnl3RTQcx2F~jOZLTJugCqmWFeA~gG-0iKWxBkQ5bSntif0-B4H-RBZz6bggu37KcPyomJVlvJkugxnP~09WDo-fEJpMmTTFTjAKWglkX9JiHl8AjpuogFWt5Px81PLIXVe9Q5JHnh3V8KduH0rzIQNds5J~wj~nkSu2q4Vhude747YcBnzveTdoZXOXGgxLZE0nGkglDk9KCueSwk6XGaaTdKjHfQI~OG0oO9eDwHhM6Og__&Key-Pair-Id=K1YS7LZGUP96OI",
+      "audio_ok": true,
+      "track_count": 3,
+      "status": "success",
+      "error": ""
+    },
+    {
+      "index": 5049,
+      "title": "EDX – No Xcuses 823",
+      "page_url": "https://www.edmliveset.com/radio/edx-no-xcuses-823/",
+      "audio_url": "https://content.libsyn.com/p/b/d/e/bdefd2879dc18bb9/ENOX_823_Podcasthjkgd.mp3?c_id=209344029&cs_id=209344029&response-content-type=audio%2Fmpeg&Expires=1796299689&Signature=Dz5Ejp6WERzxFpPMosi8pjPY9ag2MtWSUnuh71XA3NoM8YwrOh4VEfx~DhBZ2aQ1Ewv68pFyuXm5qffg89f0YV9bdX81qr2a5hXEJe3zL0bO-Khr3BUusQiUCuCDTl72beYqyYV6DqfEOQ1kRiI2Nr7cJWsoTc6jLNaaosVT3x9L0PWLwBSpOfq4FFqYuuGlXLulLY~dBoMEwbAQV63twbThwZ6ILqKmlVY4uPCFB8kw9WD0yyAwXINEJ8SvicfSnltC~sjKi2-73lBviT1jV8fq4CcmYy0HAO2o0nekKIaTZUFhfdoLKTKgYyh0-DrdCR014ly9-2kWqchX3qwANw__&Key-Pair-Id=K1YS7LZGUP96OI",
+      "audio_ok": true,
+      "track_count": 2,
+      "status": "success",
+      "error": ""
+    },
+    {
       "index": 4940,
-      "title": "",
+      "title": "Bad Syntax – Best Drum and Bass Podcast 620 (Procter Dre Guestmix)",
       "page_url": "https://www.edmliveset.com/radio/bad-syntax-best-drum-and-bass-podcast-620-procter-dre-guestmix/",
       "audio_url": "",
       "audio_ok": false,
-      "track_count": 0,
-      "status": "failed",
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.edmliveset.com', port=443): Max retries exceeded with url: /radio/bad-syntax-best-drum-and-bass-podcast-620-procter-dre-guestmix/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.edmliveset.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+      "track_count": 2,
+      "status": "warning",
+      "error": "Not confirmed audio: HTTP 404, type=text/html"
     }
   ],
   "rss_xml_valid": true,
   "new_episodes_added": 0,
-  "retry_queue_remaining": 3,
-  "old_links_retried": 1,
-  "old_links_recovered": 0,
+  "retry_queue_remaining": 1,
+  "old_links_retried": 3,
+  "old_links_recovered": 2,
   "retry_failures": 1,
-  "temporary_failures": 3,
-  "not_found_failures": 0,
-  "oldest_retry_age_days": 10.57,
+  "temporary_failures": 0,
+  "not_found_failures": 1,
+  "oldest_retry_age_days": 11.76,
   "quality_gate": "PASS",
   "archive_complete": false
 }
