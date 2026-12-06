@@ -2,21 +2,21 @@
   "mode": "incremental",
   "source": "https://www.edmliveset.com/radio/",
   "cutoff": "2025-01-01",
-  "run_at": "2026-12-06T08:23:14.289862+00:00",
-  "script_started_at_utc": "2026-12-06T08:17:31.921536+00:00",
-  "script_elapsed_seconds": 342.43,
-  "audio_refresh_seconds": 202.08,
-  "audio_urls_refreshed": 873,
-  "discovered": 6,
-  "newly_checked": 6,
-  "archived_total": 4973,
-  "published": 4973,
-  "audio_confirmed": 4973,
+  "run_at": "2026-12-06T17:32:11.950826+00:00",
+  "script_started_at_utc": "2026-12-06T17:29:06.886841+00:00",
+  "script_elapsed_seconds": 185.12,
+  "audio_refresh_seconds": 170.64,
+  "audio_urls_refreshed": 630,
+  "discovered": 1,
+  "newly_checked": 1,
+  "archived_total": 4974,
+  "published": 4974,
+  "audio_confirmed": 4974,
   "old_links_audited": 20,
-  "old_links_still_valid": 20,
-  "old_links_degraded": 0,
+  "old_links_still_valid": 19,
+  "old_links_degraded": 1,
   "moved_to_review": 0,
-  "tracklists_found": 4972,
+  "tracklists_found": 4973,
   "cover_cache": {
     "downloaded": 0,
     "reused": 4967,
@@ -46,6 +46,11 @@
         "series": "V Podcast",
         "source_url": "https://cdn.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp",
         "reason": "https://cdn.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/radio/v-podcast-174-bryan-gee/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://cdn.edmliveset.com/wp-content/uploads/2026/01/V-Podcast.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
+      },
+      {
+        "series": "Afrojack - JACKED RADIO 789 - Download Or Listen",
+        "source_url": "https://cdn.edmliveset.com/wp-content/uploads/2024/04/JACKED-Radio.webp",
+        "reason": "https://cdn.edmliveset.com/wp-content/uploads/2024/04/JACKED-Radio.webp [https://www.edmliveset.com/radio/afrojack-jacked-radio-789/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://www.edmliveset.com/wp-content/uploads/2024/04/JACKED-Radio.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://edmliveset.com/wp-content/uploads/2024/04/JACKED-Radio.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder); https://cdn.edmliveset.com/wp-content/uploads/2024/04/JACKED-Radio.webp [https://www.edmliveset.com/]: Response matches a duplicated cached image (likely hotlink-warning placeholder)"
       }
     ]
   },
@@ -56,68 +61,18 @@
   "page_limit_reached": false,
   "episodes": [
     {
-      "index": 5097,
-      "title": "Gai Barone – Patterns 729",
-      "page_url": "https://www.edmliveset.com/radio/gai-barone-patterns-729/",
-      "audio_url": "https://feeds.soundcloud.com/stream/2450601204-gai-barone-patterns-729.mp3?_=1",
-      "audio_ok": true,
-      "track_count": 2,
-      "status": "success",
-      "error": ""
-    },
-    {
-      "index": 5098,
-      "title": "Lucas & Steve – Lucas & Steve Radio 180",
-      "page_url": "https://www.edmliveset.com/radio/lucas-steve-radio-180/",
-      "audio_url": "https://content.libsyn.com/p/2/9/7/297b1c70e6f6cecf/Lucas_and_Steve_Radio_180_ENG.mp3?c_id=209623679&cs_id=209623679&response-content-type=audio%2Fmpeg&Expires=1796549857&Signature=AqtSbfS~ZuA6NmjJqrZFJPhgtmpeLxfeCCG4l-VsS4j8mqwFHeANfcXV1ekppJ-bTe3LNXxwJBnZ1jd2OAMj5qU5Jeb0lagE~fcnx~Pp8vQeSnjO9ieDfK4hiRXauswdvnQ0GkCSSESnaf4BBQMTTRXHfG2w7kIzpuPfnrhWwsQ6mCNJllgpG9G4CkHg9HfphwEZjuY~UZM4uKin7tlQJqKVXP6eJVCU2kYB~n00JV3HcJa111WbKSezzCJeLdro9K-6hIl3hyY2-bZHs-5UTg7mt6imJ2t-aOibrfWrioI9fbU48wAXj-AybLCWNfjSjJgn~p0~qqBhrXvjcN5JNw__&Key-Pair-Id=K1YS7LZGUP96OI",
-      "audio_ok": true,
-      "track_count": 20,
-      "status": "success",
-      "error": ""
-    },
-    {
-      "index": 5099,
-      "title": "Dance TV DJ Mix 687 – Agent Orange DJ (New York City, U.S.A.)",
-      "page_url": "https://www.edmliveset.com/radio/dance-tv-dj-mix-687-agent-orange-dj-new-york-city-u-s-a/",
-      "audio_url": "https://feeds.soundcloud.com/stream/2450338197-dancetelevision-dj-mix-687-agent-orange-dj-new-york-city-usa.mp3?_=1",
-      "audio_ok": true,
-      "track_count": 8,
-      "status": "success",
-      "error": ""
-    },
-    {
-      "index": 5100,
-      "title": "Magna Recordings Radio Show 450 – Chus & Ceballos",
-      "page_url": "https://www.edmliveset.com/radio/magna-recordings-radio-show-450-chus-ceballos/",
-      "audio_url": "https://ed.podomatic.net/e/magnarecordingsradioshow.podomatic.com/2026-12-05T03_00_00-08_00.mp3?_=1",
-      "audio_ok": true,
-      "track_count": 5,
-      "status": "success",
-      "error": ""
-    },
-    {
-      "index": 4940,
-      "title": "Bad Syntax – Best Drum and Bass Podcast 620 (Procter Dre Guestmix)",
-      "page_url": "https://www.edmliveset.com/radio/bad-syntax-best-drum-and-bass-podcast-620-procter-dre-guestmix/",
-      "audio_url": "https://www.edmliveset.com/wp-content/themes/hello-elementor/proxy-download.php?url=https%3A%2F%2Fmedia.blubrry.com%2F3807880%2Fmc.blubrry.com%2F3807880%2FBest-Drum-and-Bass-Podcast-620_Bad_Syntax_Procter_Dre.mp3",
-      "audio_ok": true,
-      "track_count": 2,
-      "status": "success",
-      "error": ""
-    },
-    {
       "index": 5101,
-      "title": "Afrojack – JACKED RADIO 789",
+      "title": "Afrojack - JACKED RADIO 789 - Download Or Listen",
       "page_url": "https://www.edmliveset.com/radio/afrojack-jacked-radio-789/",
-      "audio_url": "",
-      "audio_ok": false,
+      "audio_url": "https://cdn.podtoo.com/syndication/2026/12/1796237153536full_episode_JACKED-RADIO--789--WORLD-.mp3",
+      "audio_ok": true,
       "track_count": 19,
-      "status": "warning",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.edmliveset.com', port=443): Read timed out. (read timeout=25)"
+      "status": "success",
+      "error": ""
     }
   ],
   "rss_xml_valid": true,
-  "new_episodes_added": 4,
+  "new_episodes_added": 1,
   "retry_queue_remaining": 1,
   "old_links_retried": 1,
   "old_links_recovered": 1,
