@@ -1,2 +1,2 @@
 ﻿url,error_type,failure_count,first_failed_at,attempted_at,next_retry_at,retry_age_days,days_until_archive,error
-https://www.edmliveset.com/radio/lucas-steve-radio-180/,temporary_or_other,1,2026-12-06T17:32:01.884752+00:00,2026-12-06T17:32:02.246339+00:00,2026-12-06T18:32:02.246339+00:00,0,45,"Not confirmed audio: HTTP 403, type=text/xml"
+https://www.edmliveset.com/radio/lucas-steve-radio-180/,not_found,2,2026-12-06T17:32:01.884752+00:00,2026-12-07T09:07:38.027026+00:00,2026-12-07T10:07:38.027026+00:00,0,45,HTTPError: 404 Client Error: Not Found for url: https://www.edmliveset.com/?post_type=radio-test&p=483694
