@@ -1,1 +1,2 @@
 ﻿url,error_type,failure_count,first_failed_at,attempted_at,next_retry_at,retry_age_days,days_until_archive,error
+https://www.edmliveset.com/radio/don-diablo-hexagon-radio-622-generation-hex-yearmix-2026/,temporary_or_other,1,2027-01-01T07:46:02.329870+00:00,2027-01-01T07:46:08.305414+00:00,2027-01-01T08:46:08.305414+00:00,0,45,"ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
