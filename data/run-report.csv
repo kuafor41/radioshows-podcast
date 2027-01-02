@@ -1,4 +1,5 @@
 ﻿run_at,mode,discovered,newly_checked,published,retry_queue_remaining,old_links_retried,old_links_recovered,retry_failures,temporary_failures,not_found_failures,oldest_retry_age_days,quality_gate,archive_complete,script_elapsed_seconds,audio_refresh_seconds,audio_urls_refreshed
+2027-01-02T07:19:35.385559+00:00,incremental,17,17,5243,0,0,0,0,0,0,0,PASS,False,247.53,224.33,890
 2027-01-01T17:00:21.407116+00:00,incremental,1,1,5226,0,1,1,0,0,0,0,PASS,False,204.84,189.59,671
 2027-01-01T07:46:14.666498+00:00,incremental,0,0,5226,1,0,0,0,1,0,0.0,PASS,False,237.7,222.6,911
 2026-12-31T22:24:27.318308+00:00,incremental,20,20,5226,0,0,0,0,0,0,0,PASS,False,226.14,205.37,652

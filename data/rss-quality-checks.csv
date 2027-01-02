@@ -1,6 +1,6 @@
 ﻿check,status,details
-xml_parse,PASS,items=5226
-unique_guid,PASS,items=5226; duplicate_guids=0; empty_guids=0
+xml_parse,PASS,items=5243
+unique_guid,PASS,items=5243; duplicate_guids=0; empty_guids=0
 nonempty_titles,PASS,empty_titles=0
-pubdate_newest_first,PASS,items=5226; invalid_dates=0
+pubdate_newest_first,PASS,items=5243; invalid_dates=0
 valid_audio_enclosures,PASS,invalid_enclosures=0
